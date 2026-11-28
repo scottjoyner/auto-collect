@@ -2,4 +2,6 @@ Pods/
 *.xcworkspace/
 xcuserdata/
 .DS_Store
+__pycache__/
+.pytest_cache/
 
