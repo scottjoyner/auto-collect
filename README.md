@@ -5,6 +5,8 @@
 
 **Repository orientation:** This checkout extends the Overland iOS location-collection concept with an audio/location logging goal. The longer Overland documentation below describes the underlying tracking app and API; distinguish those upstream features from modifications actually implemented in this repository.
 
+**Provenance:** This repository is a fork of [Overland-iOS](https://github.com/aaronpk/Overland-iOS) by Aaron Parecki, distributed under the Apache License 2.0. See [License](#license).
+
 **Privacy:** Location, audio, and motion recordings require informed consent, appropriate OS permissions, and protected storage. Configure a test endpoint before enabling background collection.
 
 ### Find your way
