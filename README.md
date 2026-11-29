@@ -112,7 +112,7 @@ The settings in this section control features specific to the Overland app.
 
 The "Trip Settings" tab contains most of the same options as the main settings tab, but these values only apply when a trip is in progress. When a trip starts, the app will apply these settings, and when a trip ends, will revert to the main settings.
 
-You can use this for example to record low-frequency updates continusouly, but then log high-frequency updates when you start a trip.
+You can use this for example to record low-frequency updates continuously, but then log high-frequency updates when you start a trip.
 
 There are some additional settings specific to trips:
 
@@ -300,26 +300,26 @@ You can configure all of the settings in the app by having your server return ne
     "trip_mode": "walk|run|bicycle|car|taxi|bus|tram|train|metro|gondola|monorail|sleigh|plane|boat|scooter",
     "main": {
       "tracking_mode": "off|standard|significant|both",
-      "visit_tracking": true|false,
+      "visit_tracking": "true|false",
       "desired_accuracy": "nav|best|10m|100m|1km|3km",
       "activity_type": "other|car|fitness|nav|air",
-      "background_indicator": true|false,
-      "pause_automatically": true|false,
+      "background_indicator": "true|false",
+      "pause_automatically": "true|false",
       "logging_mode": "all|latest|owntracks",
-      "batch_size": 50|100|200|500|1000,
+      "batch_size": "50|100|200|500|1000",
       "resume_with_geofence": "off|100m|200m|500m|1km|2km",
       "min_distance": "off|1m|10m|50m|100m|500m",
-      "min_time": "1s|5s|10s|30s|1m|5m",
+      "min_time": "1s|5s|10s|30s|1m|5m"
     },
     "trip": {
       "desired_accuracy": "nav|best|10m|100m|1km|3km",
       "activity_type": "other|car|fitness|nav|air",
-      "background_indicator": true|false,
-      "prevent_screen_lock": true|false,
+      "background_indicator": "true|false",
+      "prevent_screen_lock": "true|false",
       "logging_mode": "all|latest|owntracks",
-      "batch_size": 50|100|200|500|1000,
+      "batch_size": "50|100|200|500|1000",
       "min_distance": "off|1m|10m|50m|100m|500m",
-      "min_time": "1s|5s|10s|30s|1m|5m",
+      "min_time": "1s|5s|10s|30s|1m|5m"
     }
   }
 }
@@ -366,7 +366,7 @@ In the Overland Server URL setup, set the "Device ID" to the Owntracks topic you
 
 This assumes you have [Xcode](https://developer.apple.com/xcode/) and [Homebrew](https://brew.sh) installed. A paid Apple Developer account is not needed.
 
-* `git clone https://github.com/aaronpk/Overland-iOS.git && cd Overland-iOS`
+* `git clone https://github.com/scottjoyner/auto-collect.git && cd auto-collect`
 * `brew install cocoapods`
 * `pod install`
 * `open Overland.xcworkspace`
