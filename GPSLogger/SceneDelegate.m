@@ -62,7 +62,13 @@
         NSString *token    = [self queryValueForKey:@"token" fromQueryItems:queryItems];
         NSString *deviceId = [self queryValueForKey:@"device_id" fromQueryItems:queryItems];
         NSString *uniqueId = [self queryValueForKey:@"unique_id" fromQueryItems:queryItems];
-        NSLog(@"Saving new config endpoint=%@ token=%@ device_id=%@ unique_id=%@", endpoint, token, deviceId, uniqueId);
+        // A partial setup URL must not clear an existing, working configuration.
+        if (endpoint.length == 0 || token.length == 0 || deviceId.length == 0) {
+            NSLog(@"Ignoring incomplete setup URL; url, credentials and device_id are required");
+            return;
+        }
+        // Never log the access token: it is a credential.
+        NSLog(@"Saving new config endpoint=%@ device_id=%@ unique_id=%@", endpoint, deviceId, uniqueId);
         [[GLManager sharedManager] saveNewDeviceId:deviceId];
         [[GLManager sharedManager] saveNewAPIEndpoint:endpoint andAccessToken:token];
         [[NSUserDefaults standardUserDefaults] setBool:[uniqueId isEqualToString:@"yes"] forKey:GLIncludeUniqueIdDefaultsName];
